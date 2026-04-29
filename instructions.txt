@@ -1,0 +1,47 @@
+
+
+Start by displaying a a 1000 x 1000 x 1000 box:
+
+Have the following inputs in a tkinter UI:
+Let the user change the size of the box (if they want)
+
+Removal depth per pulse
+Spot size
+
+Number of Passes
+
+laser x center (default to the top of the 1000 x 1000 box as 0)
+laser y center (default to the top of the 1000 x 1000 box as 0)
+
+Rectangle Mode and Single SHot Mode:
+
+For rectangle mode:
+Recangle x size
+rectangle y size
+x pitch
+y pitch
+
+For Single Shot:
+Just fire a single pulse
+
+#########################################
+Simulation Description
+
+In single shot mode, remove a cylindrical piece of material at the laser x center, laser y center
+coordinates. The amount of material removed should be the depth of removal depth per pulse and the size should be the spot size
+
+In rectangle mode, remove a cyclindrical piece of material in the rectangle but only at certain spots.
+These spots to fire a pulse are determined by the x pitch and y pitch.
+The number of passes determines how many times to repeat the rectangle.
+
+Have a FIRE button that "shoots" the laser and removes material, and updates the box
+
+
+
+
+
+
+
+
+
+
